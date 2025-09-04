@@ -28,3 +28,12 @@ This project is a Python script that fetches and saves images from the internet,
    ```bash
    git clone https://github.com/YOUR_USERNAME/Ubuntu_Requests.git
    cd Ubuntu_Requests
+
+2. Install dependencies (if not already installed):
+    pip install requests
+
+3. Run the script:
+    python ubuntu_fetcher.py
+
+4. Enter an image URL when prompted.
+    The image will be saved inside the Fetched_Images directory.
